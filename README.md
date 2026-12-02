@@ -70,6 +70,7 @@ I'm currently learning Front-End Development and building real-world projects to
 ---
 
 # 📌 My Projects
+
 ## 💳 Card Project – Educational Payment Gateway
 
 An interactive and responsive educational payment gateway interface built with HTML, CSS, JavaScript, and Tailwind CSS.
@@ -95,6 +96,7 @@ An interactive and responsive educational payment gateway interface built with H
 🔗 [Live Demo](https://mhmdkbyry908-art.github.io/card-project/)
 
 ---
+
 ## 🎮 Tic-Tac-Toe Python
 
 Object-Oriented Tic-Tac-Toe game built with Python.
@@ -125,6 +127,32 @@ Responsive Front-End practice project inspired by the Kavir website.
 🔗 [Repository](https://github.com/mhmdkbyry908-art/kavir-test-clone)
 
 🔗 [Live Demo](https://mhmdkbyry908-art.github.io/kavir-test-clone/)
+
+---
+
+## 🌌 Parallax Website
+
+A modern luxury-inspired website featuring immersive video backgrounds, parallax scrolling effects, and interactive scroll-based animations.
+
+### Features
+- Modern luxury-inspired design
+- Parallax scrolling effects
+- Full-screen video backgrounds
+- Smooth scroll-based animations
+- Interactive transitions and sections
+- Custom cursor effects
+- Horizontal scrolling animations
+
+### Technologies
+- HTML5
+- CSS3
+- JavaScript
+- CSS Animations
+- HTML5 Video
+
+🔗 [Repository](https://github.com/mhmdkbyry908-art/parallax)
+
+🔗 [Live Demo](https://mhmdkbyry908-art.github.io/parallax/)
 
 ---
 
@@ -197,7 +225,7 @@ My goal is to become a professional Front-End Developer by continuously learning
 
 # 🌐 Connect With Me
 
-📧 Email: mhmdkbyry908@gmail.com
+📧 Email: mohammadkbyry908@gmail.com
 
 💻 GitHub: [mhmdkbyry908-art](https://github.com/mhmdkbyry908-art)
 
