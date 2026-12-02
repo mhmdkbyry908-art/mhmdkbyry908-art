@@ -70,7 +70,27 @@ I'm currently learning Front-End Development and building real-world projects to
 ---
 
 # 📌 My Projects
+## 📚 GradeFlow – Student Grade Management System
 
+A modern and user-friendly student grade management system built with HTML, CSS, and JavaScript.
+
+### Features
+- Student grade management
+- Grade calculation
+- Clean and modern user interface
+- Easy-to-use design
+- Responsive layout
+
+### Technologies
+- HTML5
+- CSS3
+- JavaScript
+
+🔗 [Repository](https://github.com/mhmdkbyry908-art/GradeFlow-)
+
+🔗 [Live Demo](https://mhmdkbyry908-art.github.io/GradeFlow-/)
+
+---
 ## 💳 Card Project – Educational Payment Gateway
 
 An interactive and responsive educational payment gateway interface built with HTML, CSS, JavaScript, and Tailwind CSS.
